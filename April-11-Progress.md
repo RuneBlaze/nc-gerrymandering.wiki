@@ -4,7 +4,7 @@ Progress report, April 11, 2019.
 
 ## Reverse Search
 
-We have two reverse search algorithms that are confirmed to be working on small graphs for enumerating connected subgraphs. See the GIF below for the demo for one of the reverse search implementations.
+We have two reverse search algorithm implemenations that are confirmed to be working on small graphs for enumerating connected subgraphs. See the GIF below for the demo for one of the reverse search implementations.
 
 ![gerrymandering_-_personcountyvancecountywarrencountygranvilleprecinct](https://user-images.githubusercontent.com/18612525/55975675-7d440d00-5c58-11e9-91e9-0d140c435af2.gif)
 
