@@ -15,7 +15,7 @@ We currently have the code to convert the shapefiles and data given to us into a
 The data given (adjacency list, populations, voting data, and point sets) were parsed using ad hoc CSV parsers, pandas, and pyshp (for parsing shape files). Geometric operations (for annotating geometric information such as area of the precinct, convex hull, minimum enclosing circle) were calculated using the shapely library.
 
 Below are two plots generated using the annotated planar graph (using the Cumberland district data):
- 1. Plot of the polygonal boundary of all the precincts
+ 1. Plot of the polygonal boundaries of all the precincts
  2. Simple plot of all the nodes and edges of the planar graph, showing connectivity between precincts
 
 <img src="https://user-images.githubusercontent.com/18612525/55975951-183ce700-5c59-11e9-8e90-76b8c936b1d4.png" width="500px">
