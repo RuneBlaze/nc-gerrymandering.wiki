@@ -10,7 +10,7 @@ We have two reverse search algorithm implemenations that are confirmed to be wor
 
 ## The Planar Graph
 
-We currently have the code to convert the shapefiles and data given to us into annotated (with population, votes, geometric information) planar graphs to be fed into the reverse search algorithm. The code is in this repo.
+We currently have the code to convert the shapefiles and data given to us into annotated (with population, votes, geometric information) planar graphs representing a single district to be fed into the reverse search algorithm. The code is in this repo.
 
 The data given (adjacency list, populations, voting data, and point sets) were parsed using ad hoc CSV parsers, pandas, and pyshp (for parsing shape files). Geometric operations (for annotating geometric information such as area of the precinct, convex hull, minimum enclosing circle) were calculated using the shapely library.
 
